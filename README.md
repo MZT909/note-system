@@ -7,7 +7,7 @@
 - 后端：Spring Boot、MyBatis-Plus、JWT、拦截器
 - 前端：Vue3、Vue Router、Pinia、Axios、Element Plus
 - 数据库：MySQL
-- 工具：Maven、IDEA、Postman、Knife4j
+- 工具：Maven、IDEA、Postman
 
 ## 核心功能
 
@@ -28,17 +28,20 @@
 ```
 note-system
 ├── backend      # Spring Boot 后端服务
-└── frontend     # Vue3 前端页面
+├── frontend     # Vue3 前端页面
+├── sql          # 数据库初始化脚本
+└── docs         # 需求分析、数据库设计、接口文档
 ```
 
 ## 本地运行
 
 ### 后端
 
-1. 导入数据库 SQL，修改 `application.yml` 中的数据库配置
+1. 导入 `sql/init.sql`，修改 `backend/src/main/resources/application.yml` 中的数据库配置
 2. 启动后端
 
    ```bash
+   cd backend
    mvn spring-boot:run
    ```
 
@@ -49,6 +52,8 @@ cd frontend
 npm install
 npm run dev
 ```
+
+浏览器访问 `http://localhost:5173`，演示账号：`mzt / 123456`。
 
 ## 学习收获
 
